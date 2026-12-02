@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  --background: #06060b;
+  --foreground: #f4f4f8;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+.dot-grid-bg {
+  background-color: #06060b;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(139, 92, 246, 0.14), transparent 55%),
+    radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: 100% 100%, 24px 24px;
+}
+
+.violet-glow {
+  box-shadow: 0 0 36px -8px rgba(139, 92, 246, 0.45);
+}
+
+.violet-card {
+  background: linear-gradient(180deg, rgba(20, 18, 32, 0.92) 0%, rgba(11, 11, 18, 0.96) 100%);
+  border: 1px solid rgba(139, 92, 246, 0.32);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 246, 0.3);
+  border-radius: 9999px;
+}
